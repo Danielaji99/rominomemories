@@ -1,4 +1,4 @@
-# Romantic Website 💕
+# Romantic Website 
 
 A mobile-first, responsive personal website for sharing memories and expressing feelings. Built with vanilla HTML, CSS, and JavaScript.
 
